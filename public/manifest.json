@@ -1,0 +1,14 @@
+{
+  "name": "Pocket Ally",
+  "description": "Pocket Ally is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://a31ae234-3472-4cca-8831-a387863a6dd5.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Pocket Ally",
+      "description": "Pocket Ally is a Base Mini App built with Zara.",
+      "url": "https://a31ae234-3472-4cca-8831-a387863a6dd5.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

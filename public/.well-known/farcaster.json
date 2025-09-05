@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Pocket Ally",
+    "subtitle": "Built with Zara",
+    "description": "Pocket Ally is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://a31ae23434724cca8831a387863a6dd5-fmus.vercel.app",
+    "splashImageUrl": "https://a31ae23434724cca8831a387863a6dd5-fmus.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://a31ae23434724cca8831a387863a6dd5-fmus.vercel.app/image.png",
+    "tagline": "Pocket Ally",
+    "screenshotUrls": [
+      "https://a31ae23434724cca8831a387863a6dd5-fmus.vercel.app/screenshot.png",
+      "https://a31ae23434724cca8831a387863a6dd5-fmus.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://a31ae23434724cca8831a387863a6dd5-fmus.vercel.app/api/webhook"
+  }
+}
